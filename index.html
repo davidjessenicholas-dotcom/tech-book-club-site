@@ -1,0 +1,184 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crunchies Fried Chicken</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<div class="top-bar">Welcome to Crunchies Fried Chicken — Taste the Difference!</div>
+<header>
+  <a href="#home" class="logo">
+    <span class="logo-mark">C!</span> crunchies
+  </a>
+  <button class="menu-toggle" id="menuToggle">☰</button>
+  <nav id="mainNav">
+    <a href="#home">Home</a>
+    <a href="#menu">Our Menu</a>
+    <a href="#app">Mobile App</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+    <a href="#menu" class="btn">Explore Menu</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <p class="small-title">GOOD FOOD, GREAT MOMENTS</p>
+      <h1>Welcome to <span>Crunchies!</span></h1>
+      <h3>...taste the difference!</h3>
+      <p>Discover delicious fast food, freshly baked pastries and your favourite meals at Crunchies Fried Chicken.</p>
+      <a href="#menu" class="btn">Discover Our Menu →</a>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=1000&q=85" alt="Crispy fried chicken">
+      <div class="image-label">Fresh & Delicious!</div>
+    </div>
+  </section>
+  <section class="order-section">
+    <div>
+      <p class="small-title">YOUR MEAL, YOUR WAY</p>
+      <h2>How would you like to receive your order?</h2>
+    </div>
+    <div class="order-buttons">
+      <button class="btn" data-method="Delivery">Delivery</button>
+      <button class="btn outline-btn" data-method="Pickup">Pickup</button>
+    </div>
+    <p id="orderMessage" class="order-message"></p>
+  </section>
+  <section class="section" id="menu">
+    <div class="section-heading">
+      <p class="small-title">EXPLORE OUR FOOD</p>
+      <h2>Discover Our <span>Menu</span></h2>
+      <p>Find something delicious for every craving.</p>
+    </div>
+    <div class="categories">
+      <a class="category" href="#contact">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=85" alt="Delicious food">
+        <div class="category-info">
+          <h3>Food</h3><p>Delicious everyday favourites</p>
+        </div>
+      </a>
+      <a class="category" href="#contact">
+    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=85" alt="Delicious Burger">
+    <div class="category-info">
+      <h3>Burger</h3>
+      <p>Fresh,juicy and delicious</p>
+      </div>
+      </a>
+      <a class="category" href="#contact">
+        <img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?auto=format&fit=crop&w=700&q=80" alt="Chicken">
+        <div class="category-info">
+          <h3>Protein</h3><p>Tasty and satisfying</p>
+        </div>
+      </a>
+      <a class="category" href="#contact">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" alt="Pastries">
+        <div class="category-info">
+          <h3>Pastries</h3><p>Baked goodness</p>
+        </div>
+      </a>
+      <a class="category" href="#contact">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80" alt="Cake">
+        <div class="category-info">
+          <h3>Cakes</h3><p>Make every moment sweet</p>
+        </div>
+      </a>
+      <a class="category" href="#contact">
+        <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=700&q=80" alt="Shawarma">
+        <div class="category-info">
+          <h3>Shawarma</h3><p>Enjoy every bite</p>
+        </div>
+      </a>
+      <a class="category" href="#contact">
+    <img
+        src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=900&q=85"
+        alt="Freshly baked bread"
+    >
+    <div class="category-info">
+        <h3>Bread</h3>
+        <p>Freshly baked goodness</p>
+    </div>
+</a>
+    </div>
+  </section>
+  <section class="app-section" id="app">
+    <div class="app-image">
+      <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1000&q=85" alt="Food served on a table">
+    </div>
+    <div class="app-copy">
+      <p class="small-title">GOODNESS ON THE GO</p>
+      <h2>Order on the <span>Go!</span></h2>
+      <p>Your Crunchies favourites are never far away. Discover our mobile app options and enjoy food wherever you are.</p>
+      <a class="store-link" href="https://play.google.com/store">Google Play</a>
+      <a class="store-link" href="https://www.apple.com/app-store/">App Store</a>
+    </div>
+  </section>
+  <section class="about section" id="about">
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85" alt="Food prepared for sharing">
+    </div>
+    <div class="about-copy">
+      <p class="small-title">GET TO KNOW US</p>
+      <h2>About <span>Crunchies</span></h2>
+      <p>Crunchies Fried Chicken is a quick-service restaurant offering a variety of quality fast food products and first-class service.</p>
+      <p>We bring people together with delicious meals and memorable experiences.</p>
+      <a href="https://www.crunchiesonline.com/" class="btn">About Our Brand →</a>
+    </div>
+  </section>
+  <section class="loyalty">
+    <h2>Earn Loyalty Points!</h2>
+    <p>Make your Crunchies moments even more rewarding.</p>
+    <a href="https://www.crunchiesonline.com/" class="btn yellow-btn">Discover Crunchies</a>
+  </section>
+  <section class="newsletter section" id="newsletter">
+    <div>
+      <p class="small-title">STAY CONNECTED</p>
+      <h2>Subscribe to our <span>Newsletter</span></h2>
+      <p>Be the first to hear about our amazing offers and updates.</p>
+    </div>
+    <form id="newsletterForm">
+      <label for="email">Email Address</label>
+      <div class="email-row">
+        <input type="email" id="email" placeholder="Enter your email address" required>
+        <button class="btn" type="submit">Subscribe</button>
+      </div>
+      <p id="form-message">Stay connected with Crunchies.</p>
+    </form>
+  </section>
+</main>
+<footer id="contact">
+  <div class="footer-grid">
+    <div>
+      <a href="#home" class="logo"><span class="logo-mark">C!</span> crunchies</a>
+      <p>...taste the difference!</p>
+    </div>
+    <div>
+      <h3>Opening Hours</h3>
+      <p>Monday to Sunday</p>
+      <p>7:00 AM – 9:00 PM</p>
+    </div>
+    <div>
+      <h3>Contact Us</h3>
+      <p><a href="mailto:customercare@crunchiesonline.com">customercare@crunchiesonline.com</a></p>
+      <p>09062439146</p>
+      <p>09169982493</p>
+    </div>
+
+    <div>
+      <h3>Quick Navigation</h3>
+      <a href="#menu">Our Menu</a>
+      <a href="#about">About Us</a>
+      <a href="#app">Mobile App</a>
+      <a href="#newsletter">Newsletter</a>
+    </div>
+  </div>
+  <div class="copyright">
+    © <span id="year"></span> Crunchies Website Recreation. Educational project.
+  </div>
+</footer>
+</body>
+</htm>
