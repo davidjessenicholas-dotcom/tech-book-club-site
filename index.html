@@ -1,184 +1,206 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Crunchies Fried Chicken</title>
+  <title>Tech Book Club</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-<div class="top-bar">Welcome to Crunchies Fried Chicken — Taste the Difference!</div>
-<header>
-  <a href="#home" class="logo">
-    <span class="logo-mark">C!</span> crunchies
-  </a>
-  <button class="menu-toggle" id="menuToggle">☰</button>
-  <nav id="mainNav">
-    <a href="#home">Home</a>
-    <a href="#menu">Our Menu</a>
-    <a href="#app">Mobile App</a>
-    <a href="#about">About Us</a>
-    <a href="#contact">Contact</a>
-    <a href="#menu" class="btn">Explore Menu</a>
-  </nav>
+<header class="container header">
+  <a class="logo" href="#">▤ Tech Book Club</a>
+  <a class="button outline" href="#membership">Explore membership ↗️</a>
 </header>
-
 <main>
-  <section class="hero" id="home">
-    <div class="hero-text">
-      <p class="small-title">GOOD FOOD, GREAT MOMENTS</p>
-      <h1>Welcome to <span>Crunchies!</span></h1>
-      <h3>...taste the difference!</h3>
-      <p>Discover delicious fast food, freshly baked pastries and your favourite meals at Crunchies Fried Chicken.</p>
-      <a href="#menu" class="btn">Discover Our Menu →</a>
-    </div>
-    <div class="hero-image">
-      <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=1000&q=85" alt="Crispy fried chicken">
-      <div class="image-label">Fresh & Delicious!</div>
-    </div>
-  </section>
-  <section class="order-section">
-    <div>
-      <p class="small-title">YOUR MEAL, YOUR WAY</p>
-      <h2>How would you like to receive your order?</h2>
-    </div>
-    <div class="order-buttons">
-      <button class="btn" data-method="Delivery">Delivery</button>
-      <button class="btn outline-btn" data-method="Pickup">Pickup</button>
-    </div>
-    <p id="orderMessage" class="order-message"></p>
-  </section>
-  <section class="section" id="menu">
-    <div class="section-heading">
-      <p class="small-title">EXPLORE OUR FOOD</p>
-      <h2>Discover Our <span>Menu</span></h2>
-      <p>Find something delicious for every craving.</p>
-    </div>
-    <div class="categories">
-      <a class="category" href="#contact">
-        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=85" alt="Delicious food">
-        <div class="category-info">
-          <h3>Food</h3><p>Delicious everyday favourites</p>
-        </div>
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <p class="eyebrow">A COMMUNITY FOR CURIOUS MINDS</p>
+      <h1>Join the <span>ultimate</span> tech book club</h1>
+      <p class="lead">
+        Turn your tech reading into a shared adventure.
+        Get curated reads, thoughtful discussions, and a
+        community that helps you grow.
+      </p>
+      <a class="button dark" href="#membership">
+        Review membership options ↓
       </a>
-      <a class="category" href="#contact">
-    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=85" alt="Delicious Burger">
-    <div class="category-info">
-      <h3>Burger</h3>
-      <p>Fresh,juicy and delicious</p>
+      <div class="rating">
+        <span>👩🏻 👨🏽 👩🏾 👨🏻</span>
+        <div><strong>★★★★★</strong><br>4.8/5 from 200+ book lovers</div>
       </div>
-      </a>
-      <a class="category" href="#contact">
-        <img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?auto=format&fit=crop&w=700&q=80" alt="Chicken">
-        <div class="category-info">
-          <h3>Protein</h3><p>Tasty and satisfying</p>
-        </div>
-      </a>
-      <a class="category" href="#contact">
-        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" alt="Pastries">
-        <div class="category-info">
-          <h3>Pastries</h3><p>Baked goodness</p>
-        </div>
-      </a>
-      <a class="category" href="#contact">
-        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80" alt="Cake">
-        <div class="category-info">
-          <h3>Cakes</h3><p>Make every moment sweet</p>
-        </div>
-      </a>
-      <a class="category" href="#contact">
-        <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=700&q=80" alt="Shawarma">
-        <div class="category-info">
-          <h3>Shawarma</h3><p>Enjoy every bite</p>
-        </div>
-      </a>
-      <a class="category" href="#contact">
-    <img
-        src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=900&q=85"
-        alt="Freshly baked bread"
-    >
-    <div class="category-info">
-        <h3>Bread</h3>
-        <p>Freshly baked goodness</p>
     </div>
-</a>
+<div class="hero-art">
+  <div class="sun"></div>
+  <div class="book-stack">
+    <div class="stack-book green">CLEAN CODE</div>
+    <div class="stack-book orange">SYSTEM DESIGN</div>
+    <div class="stack-book blue">MACHINE LEARNING</div>
+  </div>
+  <div class="hero-main-book">
+    <span>THE ART OF</span>
+    <strong>TECH</strong>
+    <small>✳️</small>
+  </div>
+  <div class="note">LEARN<br>TOGETHER</div>
+  <div class="plant">🌿</div>
+  <div class="caption">GOOD BOOKS. BETTER THINKING.</div>
+</div>
+  </div>
+  <div class="container hero-bottom">
+    <span>01 / READ</span>
+    <span>02 / CONNECT</span>
+    <span>03 / GROW</span>
+  </div>
+</section>
+<section class="container trust">
+  <div>
+    <p class="eyebrow">BETTER TOGETHER</p>
+    <h2>Trusted by thousands of developers worldwide</h2>
+  </div>
+  <div class="stats">
+    <div><strong>50k+</strong><small>Members</small></div>
+    <div><strong>200+</strong><small>Books explored</small></div>
+    <div><strong>4.8/5</strong><small>Member rating</small></div>
+  </div>
+</section>
+<section class="container together">
+  <div class="feature-art">
+    <div class="feature-book">
+      BOOK OF THE MONTH
+      <h3>Designing<br>for humans</h3>
+      ✳️
     </div>
-  </section>
-  <section class="app-section" id="app">
-    <div class="app-image">
-      <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1000&q=85" alt="Food served on a table">
-    </div>
-    <div class="app-copy">
-      <p class="small-title">GOODNESS ON THE GO</p>
-      <h2>Order on the <span>Go!</span></h2>
-      <p>Your Crunchies favourites are never far away. Discover our mobile app options and enjoy food wherever you are.</p>
-      <a class="store-link" href="https://play.google.com/store">Google Play</a>
-      <a class="store-link" href="https://www.apple.com/app-store/">App Store</a>
-    </div>
-  </section>
-  <section class="about section" id="about">
-    <div class="about-image">
-      <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85" alt="Food prepared for sharing">
-    </div>
-    <div class="about-copy">
-      <p class="small-title">GET TO KNOW US</p>
-      <h2>About <span>Crunchies</span></h2>
-      <p>Crunchies Fried Chicken is a quick-service restaurant offering a variety of quality fast food products and first-class service.</p>
-      <p>We bring people together with delicious meals and memorable experiences.</p>
-      <a href="https://www.crunchiesonline.com/" class="btn">About Our Brand →</a>
-    </div>
-  </section>
-  <section class="loyalty">
-    <h2>Earn Loyalty Points!</h2>
-    <p>Make your Crunchies moments even more rewarding.</p>
-    <a href="https://www.crunchiesonline.com/" class="btn yellow-btn">Discover Crunchies</a>
-  </section>
-  <section class="newsletter section" id="newsletter">
-    <div>
-      <p class="small-title">STAY CONNECTED</p>
-      <h2>Subscribe to our <span>Newsletter</span></h2>
-      <p>Be the first to hear about our amazing offers and updates.</p>
-    </div>
-    <form id="newsletterForm">
-      <label for="email">Email Address</label>
-      <div class="email-row">
-        <input type="email" id="email" placeholder="Enter your email address" required>
-        <button class="btn" type="submit">Subscribe</button>
-      </div>
-      <p id="form-message">Stay connected with Crunchies.</p>
-    </form>
-  </section>
-</main>
-<footer id="contact">
-  <div class="footer-grid">
-    <div>
-      <a href="#home" class="logo"><span class="logo-mark">C!</span> crunchies</a>
-      <p>...taste the difference!</p>
-    </div>
-    <div>
-      <h3>Opening Hours</h3>
-      <p>Monday to Sunday</p>
-      <p>7:00 AM – 9:00 PM</p>
-    </div>
-    <div>
-      <h3>Contact Us</h3>
-      <p><a href="mailto:customercare@crunchiesonline.com">customercare@crunchiesonline.com</a></p>
-      <p>09062439146</p>
-      <p>09169982493</p>
+    <div class="quote">"The best ideas grow when shared."</div>
+  </div>
+  <div class="section-copy">
+    <p class="eyebrow">MORE THAN JUST READING</p>
+    <h2>Read together,<br><span>grow together</span></h2>
+    <p>
+      Books are better when you can talk about them.
+      Connect with curious developers, share what
+      you're learning, and discover new perspectives.
+    </p>
+    <ul>
+      <li>Thoughtful monthly book picks</li>
+      <li>Friendly group discussions</li>
+      <li>Ideas you can put into practice</li>
+    </ul>
+  </div>
+</section>
+<section class="journey">
+  <div class="container">
+    <div class="center">
+      <p class="eyebrow">SIMPLE BY DESIGN</p>
+      <h2>Your tech reading<br>journey</h2>
     </div>
 
-    <div>
-      <h3>Quick Navigation</h3>
-      <a href="#menu">Our Menu</a>
-      <a href="#about">About Us</a>
-      <a href="#app">Mobile App</a>
-      <a href="#newsletter">Newsletter</a>
+    <div class="steps">
+      <article>
+        <span>01 ↗️</span>
+        <h3>Choose your membership</h3>
+        <p>Find the plan that fits your pace and goals.</p>
+      </article>
+      <article>
+        <span>02 ↗️</span>
+        <h3>Get your monthly book pick</h3>
+        <p>Receive a carefully selected read.</p>
+      </article>
+      <article>
+        <span>03 ↗️</span>
+        <h3>Join the discussion</h3>
+        <p>Share notes, ask questions, and learn.</p>
+      </article>
+      <article>
+        <span>04 ✳️</span>
+        <h3>Grow your knowledge</h3>
+        <p>Turn fresh ideas into useful skills.</p>
+      </article>
     </div>
   </div>
-  <div class="copyright">
-    © <span id="year"></span> Crunchies Website Recreation. Educational project.
+</section>
+<section class="container membership" id="membership">
+  <div class="center">
+    <p class="eyebrow">FIND YOUR PEOPLE</p>
+    <h2>Membership options</h2>
+    <p>One good book can change your perspective.</p>
+  </div>
+  <div class="plans">
+    <article class="plan">
+      <h3>Starter</h3>
+      <h2>$19 <small>/month</small></h2>
+      <p>A great place to begin your reading journey.</p>
+      <a class="button outline" href="mailto:hello@example.com">
+        Subscribe now ↗️
+      </a>
+      <ul>
+        <li>1 book per month</li>
+        <li>Online community access</li>
+        <li>Monthly discussion notes</li>
+      </ul>
+    </article>
+
+    <article class="plan popular">
+      <span class="tag">MOST POPULAR</span>
+      <h3>Pro</h3>
+      <h2>$29 <small>/month</small></h2>
+      <p>For readers ready to go deeper.</p>
+      <a class="button dark" href="mailto:hello@example.com">
+        Subscribe now ↗️
+      </a>
+      <ul>
+        <li>1 book per month</li>
+        <li>Everything in Starter</li>
+        <li>Live expert sessions</li>
+        <li>Exclusive reading resources</li>
+      </ul>
+    </article>
+    <article class="plan">
+      <h3>Enterprise</h3>
+      <h2>Custom</h2>
+      <p>Bring your team together around learning.</p>
+     
+      <a class="button outline" href="#contact-email">
+  Talk to us ↗️
+</a>
+</a>
+      
+      </a>
+      <ul>
+        <li>Team reading plans</li>
+        <li>Everything in Pro</li>
+        <li>Private group discussions</li>
+      </ul>
+    </article>
+  </div>
+</section>
+<section class="closing">
+  <p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
+  <h2>Ready to debug<br>your reading list?</h2>
+  <a class="button light" href="#membership">
+    Review membership options ↑
+  </a>
+  <p>★★★★★ Join 50,000+ curious readers</p>
+</section>
+</main>
+<footer>
+  <div class="container footer">
+    <strong>▤ Tech Book Club</strong>
+
+    <p id="copyright"></p>
+  <p>
+
+    <p id="contact-email">
+  Contact me:
+  <a href="mailto:boolykjesse@gmail.com">
+    boolykjesse@gmail.com
+  </a>
+</p>
+<div>Instagram • LinkedIn • X</div>
+    
   </div>
 </footer>
+    <story>
 </body>
-</htm>
+</html>
